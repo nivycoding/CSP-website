@@ -1,0 +1,33 @@
+@charset "utf-8";
+
+body{
+	background-image: repeating-conic-gradient(pink 10%, #FAA0A0 20%);
+}
+img {
+	width: 400px;
+	border-radius: 50%;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #FAA0A0;
+}
+
+ul li {
+  float: center;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  background-color: #FFCCCB;
+}
